@@ -339,6 +339,8 @@ footer.site a {
   color: var(--muted);
 }
 
+.book-comment + .book-comment { margin-top: 0.85rem; }
+
 @media (max-width: 480px) {
   .book { flex-direction: column; }
 }
