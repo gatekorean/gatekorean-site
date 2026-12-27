@@ -318,6 +318,8 @@ footer.site a {
   margin: 0 0 0.15rem;
 }
 
+.book-title a { color: inherit; }
+
 .book-author {
   font-size: 0.85rem;
   color: var(--muted);
