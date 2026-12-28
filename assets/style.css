@@ -344,3 +344,38 @@ footer.site a {
 @media (max-width: 480px) {
   .book { flex-direction: column; }
 }
+
+/* Share buttons */
+
+.share-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.85rem;
+}
+
+.share-button,
+.instagram-link {
+  font: inherit;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 0.5rem 0.9rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.share-button[hidden] { display: none; }
+
+.share-button:hover,
+.instagram-link:hover { border-color: var(--accent); }
+
+.share-status {
+  font-size: 0.85rem;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
