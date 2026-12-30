@@ -379,3 +379,41 @@ footer.site a {
   color: var(--muted);
   overflow-wrap: anywhere;
 }
+
+/* QR code beside the book title */
+
+.book-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.book-qr { flex-shrink: 0; }
+
+/* Book notes: selected text disappears, and copying gives a notice (copy-notice.js) */
+
+.book-comment::selection,
+.book-quote::selection {
+  color: transparent;
+  background: var(--accent);
+}
+
+.copy-notice {
+  position: fixed;
+  left: 50%;
+  bottom: 1.5rem;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100% - 2rem);
+  margin: 0;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+  visibility: hidden;
+}
+
+.copy-notice.visible { visibility: visible; }
