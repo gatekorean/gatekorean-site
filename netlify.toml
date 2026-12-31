@@ -18,18 +18,3 @@
   from = "/en"
   to = "/en/"
   status = 301
-
-# The first page picks a language on the server. Doing it in the browser made
-# Google treat / and /en/ as the same page and leave /en/ out of its index.
-[[redirects]]
-  from = "/"
-  to = "/en/"
-  status = 302
-  force = true
-  conditions = {Language = ["en"]}
-
-[[redirects]]
-  from = "/"
-  to = "/ko/"
-  status = 302
-  force = true
